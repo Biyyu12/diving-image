@@ -44,5 +44,4 @@ Nomor katalog (`ARC-01`, `ARC-02`, dst.) dan jumlah artefak di halaman depan aka
 ---
 
 ## Catatan Penting
-- **Jangan hapus** file `gold-coin-face.webp` karena dipakai untuk tekstur koin emas rahasia (Easter Egg).
 - **Format yang disarankan:** **WebP** (kualitas `80–86`, sisi terpanjang `900–1200 px`) agar website tetap ringan dan cepat dibuka. Format **PNG/JPG** juga tetap bisa langsung dipakai.
